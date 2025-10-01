@@ -1,0 +1,9 @@
+{
+  "name": "com.whatap.jira.worktree",
+  "description": "Jira Worktree Native Host",
+  "path": "/Users/devload/Documents/chromeExtensionWorkspace/native-host/jira_worktree_host.py",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://EXTENSION_ID_PLACEHOLDER/"
+  ]
+}

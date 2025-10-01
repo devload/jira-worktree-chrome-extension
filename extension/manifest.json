@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Jira Worktree Creator",
+  "version": "1.0.0",
+  "description": "Create git worktrees and open Claude Code from Jira tickets",
+  "permissions": [
+    "nativeMessaging",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://whatap-labs.atlassian.net/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://whatap-labs.atlassian.net/browse/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

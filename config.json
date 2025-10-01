@@ -1,0 +1,10 @@
+{
+  "project_mappings": {
+    "MOBILE": "/Users/devload/whatap/ios_workspace",
+    "MOBILEMON": "/Users/devload/whatap/ios_workspace",
+    "AND": "/Users/devload/whatap/android_workspace"
+  },
+  "worktree_base_dir": "worktrees",
+  "base_branch": "main",
+  "claude_code_command": "claude"
+}
